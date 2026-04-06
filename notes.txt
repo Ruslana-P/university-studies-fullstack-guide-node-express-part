@@ -1,0 +1,2 @@
+app.use() // get triggered on any incoming request 
+app.post() // get triggered on only incoming post requests 
